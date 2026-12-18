@@ -1,16 +1,20 @@
-## Hi there 👋
+![Banner](https://readmewidgets.dev/Alfyus/banner?v=1)
 
-<!--
-**Alfyus/Alfyus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💡 What I'm into
 
-Here are some ideas to get you started:
+| | |
+|---|---|
+| 💻 **Computers** | hardware, builds, tinkering |
+| 🔌 **Electronics** | from circuits to embedded systems |
+| 🏋️ **Gym** | strength training, 4x per week|
+| 🎵 **Music** | always something playing in the background |
+| 🏍️ **Motorcycles** | two wheels > four |
+| 🎮 **Video games** | love competitive games |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 Projects
+
+**COMING SOON**
+
+---
