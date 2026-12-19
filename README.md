@@ -15,6 +15,6 @@
 
 ### 🔧 Projects
 
-**COMING SOON**
+![Repo Card](https://readmewidgets.dev/Alfyus/repo?repo=KONdataCleaner&v=1)
 
 ---
